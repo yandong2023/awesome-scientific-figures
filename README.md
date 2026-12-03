@@ -27,6 +27,7 @@ and the small literature on doing it well.
 - [BioRender](https://www.biorender.com/) `FREEMIUM` - Life-science illustration with a large curated icon library. Free tier watermarks and restricts publication rights.
 - [Mind the Graph](https://mindthegraph.com/) `FREEMIUM` - Illustration templates aimed at graphical abstracts and posters.
 - [Figwise](https://figwise.app) `FREEMIUM` - Generates graphical abstracts, conceptual frameworks and common statistical figures from a description or your numbers.
+- [LitFigure](https://litfigure.com/) `FREEMIUM` - AI-assisted scientific figure and graphical abstract drafts; three one-time credits after email verification, shared by generation and revisions.
 - [Affinity Designer](https://affinity.serif.com/designer/) `PAID` - One-time-purchase vector editor, a common Illustrator replacement in labs.
 - [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) `PAID` - Still what most journal production departments expect when they ask for editable vector files.
 
